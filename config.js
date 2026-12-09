@@ -40,10 +40,10 @@ window.OLTRE_CONFIG = {
   prossimaTappa: {
 
     // Compare nella barra in alto. Tienila corta: su telefono c'e' poco posto.
-    etichetta: 'Prossima tappa · novembre',
+    etichetta: '24 gennaio 2027',
 
     // Es. 'Sabato 22 novembre 2026'. Vuoto = "data in arrivo".
-    data: '',
+    data: 'Domenica 24 gennaio 2027',
 
     // Es. 'Tempio del Futuro Perduto'. Vuoto = non viene nominato nessuno spazio.
     spazio: '',

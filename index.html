@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
 <title>OLTRE · Festival itinerante e gratuito di pratiche per il corpo · Milano</title>
-<meta name="description" content="OLTRE porta pratiche di movimento, respiro e ascolto negli spazi culturali di Milano. Gratuito, in gruppi di circa trenta persone, senza esperienza richiesta. La prossima tappa è a novembre.">
+<meta name="description" content="OLTRE porta pratiche di movimento, respiro e ascolto negli spazi culturali di Milano. Gratuito, in gruppi di circa trenta persone, senza esperienza richiesta. La prossima tappa è domenica 24 gennaio 2027.">
 <link rel="canonical" href="https://www.oltre-festival.com/">
 
 <!-- ============================================================
@@ -238,7 +238,7 @@
           <span style="font-family:'Poly',serif; font-size:15px; line-height:1.5; color:#b3adc4;">una giornata dal tappetino al quotidiano, 40 partecipanti</span>
         </div>
         <div data-tappa-timeline hidden style="display:flex; flex-wrap:wrap; gap:4px 16px; align-items:baseline; padding:clamp(12px,2.4vw,16px) 0; border-top:1px solid #45423b;">
-          <span style="font-family:'JetBrains Mono',monospace; font-size:12px; letter-spacing:0.1em; color:#CBC7DA; min-width:12ch;">nov 2026</span>
+          <span style="font-family:'JetBrains Mono',monospace; font-size:12px; letter-spacing:0.1em; color:#CBC7DA; min-width:12ch;">24 gen 2027</span>
           <span data-tappa-timeline-testo style="font-family:'Satoshi Bold','Satoshi',sans-serif; font-weight:400; font-size:clamp(16px,4vw,19px); letter-spacing:-0.02em;"></span>
           <span style="font-family:'Poly',serif; font-size:15px; line-height:1.5; color:#b3adc4;">prossima tappa</span>
         </div>
@@ -288,7 +288,7 @@
   <section id="prossima-tappa" style="background:#7D6074; color:#F5F0D8; padding:clamp(40px,8vw,80px) clamp(20px,5.5vw,56px); box-sizing:border-box; display:flex; flex-direction:column; gap:clamp(22px,4vw,32px);">
     <div style="display:flex; flex-direction:column; gap:12px;">
       <span style="font-family:'JetBrains Mono',monospace; font-size:12px; letter-spacing:0.2em; text-transform:uppercase; color:#e0d3dc;">Prossima tappa</span>
-      <h2 data-tappa-titolo style="font-family:'Satoshi Black','Satoshi',sans-serif; font-weight:400; font-size:clamp(28px,7vw,52px); line-height:0.96; letter-spacing:-0.035em; text-transform:uppercase; margin:0;">Novembre 2026</h2>
+      <h2 data-tappa-titolo style="font-family:'Satoshi Black','Satoshi',sans-serif; font-weight:400; font-size:clamp(28px,7vw,52px); line-height:0.96; letter-spacing:-0.035em; text-transform:uppercase; margin:0;">Domenica 24 gennaio 2027</h2>
     </div>
     <p data-tappa-testo style="font-family:'Poly',serif; font-size:clamp(17px,4.2vw,22px); line-height:1.5; color:#f0e6ed; margin:0; max-width:40ch; text-wrap:pretty;"></p>
     <div data-tappa-bottoni style="display:flex; flex-wrap:wrap; gap:12px;"></div>
@@ -313,7 +313,7 @@
     <div style="display:flex; flex-direction:column; gap:10px;">
       <details style="background:#F5F0D8; border-radius:14px; padding:0 clamp(18px,4.5vw,26px);">
         <summary style="display:flex; align-items:center; justify-content:space-between; gap:16px; padding:20px 0; min-height:44px; box-sizing:border-box; font-family:'Satoshi Bold','Satoshi',sans-serif; font-weight:400; font-size:clamp(16px,4vw,19px); letter-spacing:-0.02em;">Quando è la prossima tappa?<span class="sign" style="font-family:'JetBrains Mono',monospace; font-size:20px; color:#7D6074; flex-shrink:0;">+</span></summary>
-        <p style="font-family:'Poly',serif; font-size:clamp(15px,3.9vw,18px); line-height:1.6; color:#5f5b51; margin:0; padding:0 0 22px; max-width:46ch; text-wrap:pretty;">A novembre. Data e spazio li annunciamo su Instagram.</p>
+        <p style="font-family:'Poly',serif; font-size:clamp(15px,3.9vw,18px); line-height:1.6; color:#5f5b51; margin:0; padding:0 0 22px; max-width:46ch; text-wrap:pretty;">Domenica 24 gennaio 2027. Lo spazio lo annunciamo su Instagram.</p>
       </details>
       <details style="background:#F5F0D8; border-radius:14px; padding:0 clamp(18px,4.5vw,26px);">
         <summary style="display:flex; align-items:center; justify-content:space-between; gap:16px; padding:20px 0; min-height:44px; box-sizing:border-box; font-family:'Satoshi Bold','Satoshi',sans-serif; font-weight:400; font-size:clamp(16px,4vw,19px); letter-spacing:-0.02em;">Quanto costa?<span class="sign" style="font-family:'JetBrains Mono',monospace; font-size:20px; color:#7D6074; flex-shrink:0;">+</span></summary>
@@ -488,7 +488,7 @@
   var heroBox = document.querySelector('[data-tappa-hero]');
   var heroTxt = document.querySelector('[data-tappa-hero-testo]');
   if (heroBox && heroTxt) {
-    heroTxt.textContent = quando || 'Novembre 2026 · data e spazio in arrivo';
+    heroTxt.textContent = quando || 'Gennaio 2027 · data e spazio in arrivo';
     heroBox.hidden = false;
   }
 
@@ -536,7 +536,7 @@
       if (linkOrg) bottoni.appendChild(bottone('Segui su Eventbrite', linkOrg, 'segui-eventbrite', 'segui_eventbrite', false));
     } else {
       // STATO A — ancora da annunciare
-      corpo.textContent = 'Novembre 2026. Data e spazio in arrivo: li annunciamo prima su Instagram.';
+      corpo.textContent = 'Gennaio 2027. Data e spazio in arrivo: li annunciamo prima su Instagram.';
       bottoni.appendChild(bottone('Segui Oltre su Instagram', 'https://www.instagram.com/oltre_festival/', 'instagram-tappa', 'clic_instagram', true));
       if (linkOrg) bottoni.appendChild(bottone('Segui su Eventbrite', linkOrg, 'segui-eventbrite', 'segui_eventbrite', false));
     }
