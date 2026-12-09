@@ -110,6 +110,53 @@
     .gal-pista { scroll-behavior:auto; }
   }
 </style>
+<!-- ============================================================
+     LO SCORRIMENTO NON RIPARTE DA SOLO AL REFRESH
+     Su iPhone, ricaricando la pagina, Safari rimetteva la posizione
+     di prima o saltava all'ancora rimasta nell'indirizzo (es. #ospita
+     dopo aver toccato "Ospita una tappa"). Con lo scorrimento morbido
+     attivo sembrava che la pagina scendesse da sola.
+     ============================================================ -->
+<script>
+(function () {
+  // Al refresh si riparte dall'inizio della pagina.
+  if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+
+  function togliAncora() {
+    if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+  }
+
+  function vaiA(el, subito) {
+    try {
+      el.scrollIntoView({ block: 'start', behavior: subito ? 'instant' : 'smooth' });
+    } catch (err) {
+      el.scrollIntoView(true);   // browser piu' vecchi
+    }
+  }
+
+  // Un link condiviso con l'ancora porta comunque alla sezione, una volta
+  // sola: poi l'ancora sparisce dall'indirizzo e il refresh riparte dall'inizio.
+  var idIniziale = location.hash ? decodeURIComponent(location.hash.slice(1)) : '';
+  window.addEventListener('load', function () {
+    var dest = idIniziale && document.getElementById(idIniziale);
+    if (dest) vaiA(dest, true);
+    else window.scrollTo(0, 0);
+    togliAncora();
+  });
+
+  // I link interni portano alla sezione senza scrivere #... nell'indirizzo.
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest ? e.target.closest('a[href^="#"]') : null;
+    if (!a) return;
+    var id = a.getAttribute('href').slice(1);
+    var dest = id && document.getElementById(id);
+    if (!dest) return;
+    e.preventDefault();
+    if (id === 'top') window.scrollTo({ top: 0, behavior: 'smooth' });   // il logo: proprio in cima
+    else vaiA(dest, false);
+  });
+})();
+</script>
 </head>
 <body>
 <div style="font-family:'Satoshi',sans-serif; color:#2B2A26; background:#F5F0D8; width:100%; box-sizing:border-box;" lang="it">
